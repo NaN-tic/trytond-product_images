@@ -13,3 +13,15 @@ msgstr "Imágenes"
 msgctxt "view:product.template:"
 msgid "Images"
 msgstr "Imágenes"
+
+msgctxt "field:product.template,image:"
+msgid "Image"
+msgstr "Imagen"
+
+msgctxt "field:product.template,image_thumb:"
+msgid "Image Thumb"
+msgstr "Miniatura de la imagen"
+
+msgctxt "field:product.template,image_thumb_filename:"
+msgid "File Name Image Thumb"
+msgstr "Nombre del archivo de la miniatura"
